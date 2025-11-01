@@ -1,0 +1,18 @@
+{
+ "name": "nodejs-jenkins-demo",
+ "version": "1.0.0",
+ "description": "Simple Node.js app for Jenkins CI/CD demo",
+ "main": "app.js",
+ "scripts": {
+   
+   "start": "node app.js",
+   "test": "node test.js",
+   "build": "echo 'Building application...' && npm test"
+},
+"keywords": ["jenkins", "nodejs", "cicd"],
+"author": "Joseph Espinoza",
+"license": "ISC",
+"dependencies": {
+  "express": "^4.18.2"
+ }
+}
